@@ -195,7 +195,7 @@ details[open] .when-open { display: inline; }
 .post-body h2 { margin-top: var(--s4); font-size: 1.375rem; line-height: 1.2; letter-spacing: 0.08em; color: var(--text); }
 .post-body p a { color: var(--link); }
 .post-body p a:hover { color: var(--text); }
-.post-body .caption { margin-top: calc(-1 * var(--s5)); font-style: italic; font-size: 1.0625rem; line-height: 1.4; color: var(--muted); }
+.post-body .caption { margin-top: calc(-1 * var(--s5)); margin-bottom: var(--s2); font-style: italic; font-size: 1.0625rem; line-height: 1.4; color: var(--muted); }
 @media (min-width: 48rem) { .screens { padding: var(--s6); } .screens div { grid-template-columns: repeat(4, 1fr); gap: var(--s5); } }
 
 /* Text pages (4.7) */
@@ -348,6 +348,8 @@ footer { padding: 3rem var(--side) 1.75rem; background: var(--footer-ground); di
 .f-saucer { fill: var(--saucer); } .f-saucer-shadow { fill: var(--saucer-shadow); } .f-saucer-dip { fill: var(--saucer-dip); }
 .s-cream { fill: none; stroke: var(--cream); stroke-width: 2; } .s-ink { fill: none; stroke: var(--ink); stroke-width: 2; }
 .s-sea { fill: none; stroke: var(--sea); stroke-width: 2; stroke-linecap: round; } .s-ochre { fill: none; stroke: var(--ochre); stroke-width: 2.5; }
+.f-poodle { fill: #C4905F; } .f-poodle-ear { fill: #A67245; } .f-poodle-snout { fill: #DDB48A; }
+.s-smile { fill: none; stroke: var(--ink); stroke-width: 1.2; stroke-linecap: round; }
 .lens { fill: var(--void); stroke: var(--cream); stroke-width: 2; }
 
 /* Motion (3.16, Slow pour) */
