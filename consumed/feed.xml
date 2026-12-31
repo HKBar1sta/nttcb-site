@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Consumed · NTTCB</title>
+<link>https://nttcb.de/consumed/</link>
+<description>The void, but with an RSS feed.</description>
+<language>en</language>
+<atom:link href="https://nttcb.de/consumed/feed.xml" rel="self" type="application/rss+xml"/>
+</channel>
+</rss>
