@@ -44,7 +44,7 @@
   --rim: #F1E8D6;
   /* type and space */
   --display: "Jost", "Jost Fallback", sans-serif;
-  --reading: "Newsreader", "Newsreader Fallback", serif;
+  --reading: "Newsreader", "Newsreader Fallback", "Noto Serif CJK HK", "Noto Serif HK", "Songti TC", "PMingLiU", serif;
   --mono: "DM Mono", "DM Mono Fallback", monospace;
   --s1: 0.25rem; --s2: 0.5rem; --s3: 0.75rem; --s4: 1rem; --s5: 1.5rem; --s6: 2.5rem; --s7: 4rem; --s8: 5.5rem;
   --side: clamp(1.25rem, 4vw, 3.5rem);
@@ -169,6 +169,10 @@ details[open] .when-open { display: inline; }
 .entry-words { display: flex; flex-direction: column; gap: var(--s2); }
 .entry-title { font: 700 1.25rem/1.2 var(--display); letter-spacing: 0.05em; text-transform: uppercase; }
 .entry-thought { font-style: italic; font-size: clamp(1.25rem, 3vw, 1.5rem); line-height: 1.35; }
+.entry-thought:lang(yue) { font-style: normal; } /* Chinese has no italics */
+.entry-photo { display: block; align-self: flex-start; width: auto; max-width: 100%; height: auto; max-height: 24rem; object-fit: contain; border-radius: 4px; }
+.entry:has(.entry-photo) { align-items: start; }
+.entry:has(.entry-photo) .dot { margin-top: 0.3125rem; }
 .entry:hover :is(.entry-title, .entry-thought) { text-decoration: underline; text-decoration-color: var(--link); text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
 .entry-rating { grid-column: 3; display: flex; align-items: center; gap: var(--s3); }
 .cups { fill: none; stroke: var(--text); stroke-width: 2; stroke-linejoin: round; }
@@ -186,6 +190,8 @@ details[open] .when-open { display: inline; }
 .post-head { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s4); padding-top: var(--s4); }
 .post-head h1 { font-size: clamp(min(2.625rem, 11.5vw), 6vw, 4.5rem); line-height: 1; letter-spacing: 0.05em; }
 .post-head .thought { max-width: 22em; font: italic 400 clamp(1.75rem, 5vw, 2.75rem)/1.25 var(--reading); letter-spacing: 0; text-transform: none; }
+.post-photo { display: block; width: 100%; max-width: 30rem; height: auto; border-radius: 4px; }
+.in-puns .thought { width: 100%; max-width: none; padding: clamp(2.5rem, 10vw, 6rem) var(--s4); border-radius: 4px; background: var(--accent); color: var(--cream); font-style: normal; font-size: clamp(2.25rem, 12vw, 6.5rem); line-height: 1.2; text-align: center; }
 .rating { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); font: 400 0.875rem/1.4 var(--mono); }
 .rating em { font: italic 400 1.125rem/1.4 var(--reading); color: var(--soft); }
 .screens { padding: var(--s5); border-radius: 4px; background: var(--accent); }

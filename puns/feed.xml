@@ -6,5 +6,26 @@
 <description>The void, but with an RSS feed.</description>
 <language>en</language>
 <atom:link href="https://nttcb.de/puns/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>「冇蛋好食」</title>
+<link>https://nttcb.de/puns/3/</link>
+<guid>https://nttcb.de/puns/3/</guid>
+<pubDate>Thu, 31 Dec 2026 17:59:57 +0000</pubDate>
+<description>「冇蛋好食」</description>
+</item>
+<item>
+<title>「禮醬多」</title>
+<link>https://nttcb.de/puns/2/</link>
+<guid>https://nttcb.de/puns/2/</guid>
+<pubDate>Thu, 31 Dec 2026 17:59:56 +0000</pubDate>
+<description>「禮醬多」</description>
+</item>
+<item>
+<title>「好事成鬆」</title>
+<link>https://nttcb.de/puns/1/</link>
+<guid>https://nttcb.de/puns/1/</guid>
+<pubDate>Thu, 31 Dec 2026 17:59:55 +0000</pubDate>
+<description>「好事成鬆」</description>
+</item>
 </channel>
 </rss>
