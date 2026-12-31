@@ -93,7 +93,7 @@ svg { display: block; flex-shrink: 0; }
 .in-consumed { --accent: var(--ochre); }
 .in-snapshots { --accent: var(--terracotta); }
 .in-kyle { --accent: var(--blush); }
-.in-puns { --accent: var(--plum); }
+.in-typos { --accent: var(--plum); }
 
 .skip { position: absolute; left: -999rem; z-index: 3; }
 .skip:focus { left: var(--s4); top: var(--s4); padding: var(--s3) var(--s4); background: var(--text); color: var(--ground); }
@@ -191,7 +191,7 @@ details[open] .when-open { display: inline; }
 .post-head h1 { font-size: clamp(min(2.625rem, 11.5vw), 6vw, 4.5rem); line-height: 1; letter-spacing: 0.05em; }
 .post-head .thought { max-width: 22em; font: italic 400 clamp(1.75rem, 5vw, 2.75rem)/1.25 var(--reading); letter-spacing: 0; text-transform: none; }
 .post-photo { display: block; width: 100%; max-width: 30rem; height: auto; border-radius: 4px; }
-.in-puns .thought { width: 100%; max-width: none; padding: clamp(2.5rem, 10vw, 6rem) var(--s4); border-radius: 4px; background: var(--accent); color: var(--cream); font-style: normal; font-size: clamp(2.25rem, 12vw, 6.5rem); line-height: 1.2; text-align: center; }
+.in-typos .thought { width: 100%; max-width: none; padding: clamp(2.5rem, 10vw, 6rem) var(--s4); border-radius: 4px; background: var(--accent); color: var(--cream); font-style: normal; font-size: clamp(2.25rem, 12vw, 6.5rem); line-height: 1.2; text-align: center; }
 .rating { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); font: 400 0.875rem/1.4 var(--mono); }
 .rating em { font: italic 400 1.125rem/1.4 var(--reading); color: var(--soft); }
 .screens { padding: var(--s5); border-radius: 4px; background: var(--accent); }
@@ -251,7 +251,7 @@ details[open] .when-open { display: inline; }
 .hero :focus-visible { outline-color: var(--ink); }
 .cup-above, .cup-side { width: min(17rem, 72vw); height: auto; justify-self: center; }
 .poster { display: grid; justify-items: center; gap: var(--s5); padding: var(--s6) var(--s5) var(--s5); border-radius: 4px; background: var(--accent); color: var(--ink); text-align: center; }
-.poster:is(.in-projects, .in-puns) { color: var(--cream); }
+.poster:is(.in-projects, .in-typos) { color: var(--cream); }
 .poster h2 { font-size: clamp(min(2rem, 9vw), 6vw, 3rem); line-height: 0.98; letter-spacing: 0.05em; }
 .poster p { margin-top: var(--s4); font-style: italic; font-size: min(1.5rem, 6.7vw); line-height: 1.4; }
 .poster .emblem, .poster .cup-above { width: 100%; max-width: 16rem; height: auto; }
